@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Документы — Портфолио</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">Портфолио</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Меню">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="achievements.html">Достижения</a></li>
+            <li><a href="documents.html" class="active">Документы</a></li>
+            <li><a href="works.html">Работы</a></li>
+            <li><a href="citizen.html">Я гражданин</a></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="page-header">
+    <h1>Документы</h1>
+    <div class="ornament-divider" style="display: flex; align-items: center; justify-content: center; height: auto; max-width: none; margin: 12px 0;">
+        <span style="font-size: 16px; letter-spacing: 8px; color: rgba(255,255,255,0.5); position: relative; z-index: 1;">✧ ✦ ✧</span>
+    </div>
+    <p>Сертификаты дополнительного образования и волонтёрство</p>
+</div>
+
+<section class="section">
+    <div class="container">
+        <h2 class="section-title fade-in">Сертификаты и свидетельства о дополнительном образовании</h2>
+        <div class="ornament-divider fade-in">
+            <img src="assets/pngfind.com-purple-divider-png-5153487.png" alt="Разделитель" style="max-width: 300px; height: auto; opacity: 0.8;">
+        </div>
+        <div class="gallery single fade-in" style="margin-bottom: 24px;">
+            <div class="gallery-item" onclick="openModal(this)">
+                <img src="assets/education/photo_5407050336457320988_x.jpg" alt="Сертификат доп. образования">
+                <p>Сертификат дополнительного образования</p>
+            </div>
+        </div>
+        <div class="file-list fade-in">
+            <a href="assets/education/stepik-certificate-2223-7fc7687.pdf" target="_blank" class="file-link">Сертификат Stepik</a>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt">
+    <div class="container">
+        <h2 class="section-title fade-in">Волонтёрство</h2>
+        <div class="ornament-divider fade-in">
+            <img src="assets/pngfind.com-purple-divider-png-5153487.png" alt="Разделитель" style="max-width: 300px; height: auto; opacity: 0.8;">
+        </div>
+        <div class="gallery single fade-in">
+            <div class="gallery-item" onclick="openModal(this)">
+                <img src="assets/volunteer/photo_5195157055462313025_y.jpg" alt="Волонтёрство">
+                <p>Участие в волонтёрской деятельности</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="modal" id="modal" onclick="closeModal()">
+    <span class="modal-close" onclick="closeModal()">&times;</span>
+    <img class="modal-img" id="modalImg" alt="">
+</div>
+
+<footer class="footer">
+    <div class="footer-content">
+        <h3 class="footer-title">Связаться со мной</h3>
+        <div class="footer-links">
+            <a href="https://vk.com/ssv3tik" target="_blank" class="footer-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13.162 18.994c.5 0 .5-.25.5-.5v-1.248c0-.537.474-1.246 1.03-1.011.556.234 1.089.745 1.54 1.26.45.514.783 1.048 1.15 1.248.367.2 1.263.25 1.263.25l2.598-.013s1.36-.084.715-1.16c-.053-.088-.378-.615-1.942-1.738-1.636-1.174-1.418-0.984.554-3.015 1.2-1.236 1.68-1.991 1.531-2.314-.142-.307-1.018-.226-1.018-.226l-2.93.02s-.218-.03-.38.067c-.16.097-.262.323-.262.323s-.47 1.253-1.097 2.32c-1.323 2.248-1.853 2.366-2.07 2.225-.506-.33-.38-1.32-.38-2.024 0-2.2.333-3.116-.65-3.354-.327-.08-.567-.131-1.402-.14-.07-.001-1.3-.01-1.3-.01s-.78.008-.78.008-.54.172-.402.502c0 0 .284.585.614.585l.21.032c.658.096.88.705.88 1.575 0 .46.005 1.67-.173 2.37-.288 1.135-.927.773-0.927.773-.508-.328-.383-1.318-.383-2.022 0-.703-.017-1.202-.017-1.202s.008-.76-.36-1.06c-.267-.218-.72-.318-1.16-.327-.94-.02-1.452.076-1.452.076s-.416.07-.557.406c0 0-.13.31.164.457.294.147.698.337.698.337s.326.145.52.56c.29.625.025 1.97.025 1.97s.168 2.4-.392 2.695c-.384.203-.91-.212-2.037-2.11-.578-0.973-1.015-2.047-1.015-2.047s-.084-.208-.235-.32c-.183-.135-.438-.177-.438-.177l-2.786.018s-.418.012-.572.194c-.137.161-.01.496-.01.496s2.21 5.175 4.712 7.778c2.295 2.387 4.9 2.231 4.9 2.231h1.18z"/></svg>
+                ВКонтакте
+            </a>
+            <a href="https://t.me/ssvetlya4ok" target="_blank" class="footer-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                Telegram
+            </a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
